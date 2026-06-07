@@ -1,0 +1,9 @@
+How long does it take to learn to play the violin?
+What do you already know?
+How good do you want to be at it?
+==================================================
+
+1. Read the tour of C++
+2. Master Data Strucutres and Algorithms
+   -- Linked List, Vectors, Hash Tables
+3. Computer Science and application areas
